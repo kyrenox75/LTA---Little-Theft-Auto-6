@@ -1,0 +1,8 @@
+LTA 0.8.1 - DEVELOPMENT BUILD
+
+This folder contains locally compiled Windows binaries and replacement shaders.
+It is not a validated release package: `lta.exe shader-key` reports a stale embedded translation manifest.
+Do not treat this build as release-ready. Regenerate and verify the translation manifest with the required game shader inputs, then rebuild the runner.
+
+The runner was built for x86-64-v3 (including AVX2 CPU support). Build ID: dev.
+No NSIS installer is included.
