@@ -1,5 +1,11 @@
 # Changelog
 
+## LTA 0.2.1 — Unified launcher logo
+
+- Use the supplied LTA 6 artwork in the launcher title bar, startup splash and favicon.
+- Expose the runner's existing 50 FPS cap in launcher settings for compatible 2× frame-generation setups.
+- No runner, shader or cache behavior changed; this release makes no performance claim.
+
 ## 0.8.1 - Launcher startup crash fix with mod proxies and native Ultrawide Auto resolution
 
 **Upgrade from v0.8.0.** Keep your shader cache. Zero shader or runtime changes (all 25,904 verified programs and existing driver pipelines stay 100% warm).
@@ -780,7 +786,7 @@ Drop-in update over `v0.4.13` with **zero shader-cache or PSO-cache invalidation
 
 - **Borderless fullscreen keeps the picture's shape (PR #22 by @SixEyedVixen):** on monitors that are not 16:9 (16:10 such as 2560x1600 or 1920x1200, ultrawide such as 3440x1440), borderless mode no longer stretches the 16:9 picture. The game window is sized to the picture and centred, with black bars over the rest of the monitor; the bars hide when the game is minimized and follow the window to another monitor or after a display or scaling change. 16:9 monitors behave as before. `LARP_BORDERLESS_STRETCH=1` brings back the stretched picture. Not applied under Wine.
 - **Launcher:** new **Join Fluxer** (LTA community server) and **Support LTA** (Ko-fi) buttons at the bottom of the sidebar, above the version card. They open in your default browser.
-- **README:** links to the [LTA Fluxer server](https://fluxer.gg/KWtkSeP9) and [Ko-fi](https://ko-fi.com/Zephyr_023).
+- **README:** documented community and project-support channels.
 
 ## 0.4.7 — AMD RX 9070 XT `amdxc64.dll` Crash Fix, Async Opus/DSP Audio Crackling Cure, O(1) XMA Cursor & Fixed Launcher Crash Log Reader
 
