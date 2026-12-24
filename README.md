@@ -1,6 +1,6 @@
 # LTA — Little Theft Auto 6
 
-LTA is a Windows x64 game-compatibility runner with an optional desktop launcher. It translates and runs a game installation supplied by the user; it is not the game itself and is not affiliated with the game’s publisher or developer.
+LTA is a Windows x64 game-compatibility runner with an optional desktop launcher, based on VODKA by skuza. It translates and runs a game installation supplied by the user; it is not the game itself and is not affiliated with the game’s publisher or developer.
 
 LTA does not distribute game files, game assets, saves, or proprietary SDK binaries. Use only a game copy you are authorized to use. The project is based on and incorporates other open-source work; see [License and acknowledgements](#license-and-acknowledgements).
 
@@ -146,6 +146,7 @@ LTA is licensed under **GPL-3.0-or-later**. Components from other projects retai
 
 LTA builds on work by these projects and contributors; this list is not a claim of sole authorship:
 
+- **VODKA**, by skuza, is the upstream project LTA is based on. [VODKA source](https://git.gtahub.st/skuza/vodka).
 - **VIctory**, by Marvisak and contributors, provides the original Xbox Series compatibility layer. [VIctory](https://github.com/Marvisak/VIctory).
 - **XCL**, by ivall and contributors, served as a reference for title behavior. [XCL](https://github.com/ivall/xcl).
 - **[@frizzynero](https://github.com/nerofrizzy)** contributed ideas and implementation behind the shader-cache write fallback and opt-in sun-shadow tile packing adapted from [Whiskey v0.1.1](https://github.com/nerofrizzy/Whiskey/releases/tag/v0.1.1).
